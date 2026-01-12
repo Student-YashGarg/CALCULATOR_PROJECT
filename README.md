@@ -42,4 +42,5 @@ The project provides basic and advanced calculator functionalities with a **clea
   
   Yash Garg
   B.Tech Graduate
+  
   Python | CustomTkinter | GUI Development
